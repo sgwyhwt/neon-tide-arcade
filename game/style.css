@@ -1,0 +1,29 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #050514;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+#hint {
+  position: fixed;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  color: rgba(180, 200, 255, 0.55);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  pointer-events: none;
+  white-space: nowrap;
+  user-select: none;
+}
